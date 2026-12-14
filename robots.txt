@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tablegrab.formqivo.com/sitemap.xml
