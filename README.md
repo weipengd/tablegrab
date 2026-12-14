@@ -12,4 +12,6 @@ Check that the preview has three columns. The comma inside the quoted product na
 
 [HTML tables to Excel](https://tablegrab.formqivo.com/html-table-to-excel/) · [Website lists to CSV](https://tablegrab.formqivo.com/website-list-to-csv/)
 
+[CSV to Markdown tables](https://tablegrab.formqivo.com/csv-to-markdown-table/?utm_source=github&utm_medium=referral&utm_campaign=csv_markdown_v1)
+
 This repository hosts the TableGrab website.
